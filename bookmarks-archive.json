@@ -4,7 +4,7 @@
    "folder": "收藏夹栏",
    "title": "花瓣网 · 设计灵感采集",
    "url": "https://huaban.com/discovery",
-   "visits": 2624,
+   "visits": 2643,
    "category": "🎨 设计社区",
    "is_local": false
   },
@@ -580,7 +580,7 @@
    "folder": "其他收藏夹 / 新建文件夹",
    "title": "空白邮票素材 - 搜索 图片",
    "url": "https://cn.bing.com/images/search?view=detailV2&ccid=7hcCi%2FY%2B&id=F2786E71A72001E1224EF71945698E6D99B1A463&thid=OIP.7hcCi_Y-38kx-djXyR6UZQAAAA&mediaurl=https%3A%2F%2Fpngpai.com%2Fpai_img%2Fsml%2F584bc1bf-c5c3-4611-9120-bcf9cbadbb35.png&exph=461&expw=350&q=%E7%A9%BA%E7%99%BD%E9%82%AE%E7%A5%A8%E7%B4%A0%E6%9D%90&FORM=IRPRST&ck=67A19F045224BBD3186960A3834CCF63&selectedIndex=136&itb=1&cw=1375&ch=637&ajaxhist=0&ajaxserp=0",
-   "visits": 525,
+   "visits": 533,
    "category": "📷 图片与素材",
    "is_local": false
   },
@@ -994,7 +994,7 @@
    "folder": "收藏夹栏",
    "title": "B站",
    "url": "https://www.bilibili.com/",
-   "visits": 1486,
+   "visits": 1489,
    "category": "📺 社媒与日常",
    "is_local": false
   }
@@ -1053,6 +1053,14 @@
    "title": "抖音精选电脑版 - 抖音旗下优质视频平台",
    "url": "https://www.douyin.com/jingxuan",
    "visits": 20,
+   "category": "📦 软件与工具站",
+   "is_local": false
+  },
+  {
+   "folder": "收藏夹栏",
+   "title": "即梦AI - 一站式AI创作平台",
+   "url": "https://jimeng.jianying.com/ai-tool/home/?utm_medium=bingpc&utm_source=bing&utm_campaign=gnc&ad_platform_id=Microsoft_NoClick&aid=151912113&cid=254119637&need_login=true&a_keywordid=76554398886866&Campaign=%E5%8A%9F%E8%83%BD%E8%AF%8D-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90&AdGroup=%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90-AI%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90&a_planid=488268494&a_unitid=1224857586927440&a_matchtype=p&a_creative=76553745018862&keyword=ai%E7%94%9F%E6%88%90%E8%A7%86%E9%A2%91%E7%9A%84&msclkid=0a8ed7d0d72c1d00a0d3bd15d9e5e168&BidMatchType=bp",
+   "visits": 16,
    "category": "📦 软件与工具站",
    "is_local": false
   },
@@ -1260,14 +1268,6 @@
    "folder": "收藏夹栏",
    "title": "iconfont-阿里巴巴矢量图标库",
    "url": "https://www.iconfont.cn/",
-   "visits": 0,
-   "category": "📦 软件与工具站",
-   "is_local": false
-  },
-  {
-   "folder": "收藏夹栏",
-   "title": "即梦AI - 一站式AI创作平台",
-   "url": "https://jimeng.jianying.com/ai-tool/home/?utm_medium=bingpc&utm_source=bing&utm_campaign=gnc&ad_platform_id=Microsoft_NoClick&aid=151912113&cid=254119637&need_login=true&a_keywordid=76554398886866&Campaign=%E5%8A%9F%E8%83%BD%E8%AF%8D-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90&AdGroup=%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90-AI%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90&a_planid=488268494&a_unitid=1224857586927440&a_matchtype=p&a_creative=76553745018862&keyword=ai%E7%94%9F%E6%88%90%E8%A7%86%E9%A2%91%E7%9A%84&msclkid=0a8ed7d0d72c1d00a0d3bd15d9e5e168&BidMatchType=bp",
    "visits": 0,
    "category": "📦 软件与工具站",
    "is_local": false
