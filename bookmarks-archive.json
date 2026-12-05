@@ -1002,7 +1002,7 @@
    "folder": "收藏夹栏",
    "title": "B站",
    "url": "https://www.bilibili.com/",
-   "visits": 1616,
+   "visits": 1619,
    "category": "📺 社媒与日常",
    "is_local": false
   }
@@ -1026,17 +1026,17 @@
   },
   {
    "folder": "收藏夹栏",
-   "title": "云产品免费体验馆_云产品免费试用_个人云产品试用-腾讯云",
-   "url": "https://cloud.tencent.com/act/pro/free?from_scene=register",
-   "visits": 44,
+   "title": "Civitai | Discover and Create AI Art",
+   "url": "https://civitai.com/",
+   "visits": 90,
    "category": "📦 软件与工具站",
    "is_local": false
   },
   {
    "folder": "收藏夹栏",
-   "title": "Civitai | Discover and Create AI Art",
-   "url": "https://civitai.com/",
-   "visits": 43,
+   "title": "云产品免费体验馆_云产品免费试用_个人云产品试用-腾讯云",
+   "url": "https://cloud.tencent.com/act/pro/free?from_scene=register",
+   "visits": 44,
    "category": "📦 软件与工具站",
    "is_local": false
   },
