@@ -4,7 +4,7 @@
    "folder": "收藏夹栏",
    "title": "花瓣网 · 设计灵感采集",
    "url": "https://huaban.com/discovery",
-   "visits": 2725,
+   "visits": 2737,
    "category": "🎨 设计社区",
    "is_local": false
   },
@@ -430,7 +430,7 @@
    "folder": "收藏夹栏",
    "title": "AI-agenPPT Skill｜设计经验 tenerating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime. · GitHub",
    "url": "https://github.com/op7418/guizang-ppt-skill",
-   "visits": 34,
+   "visits": 38,
    "category": "🤖 AI 创作与生成工具",
    "is_local": false
   },
@@ -438,7 +438,7 @@
    "folder": "收藏夹栏 / 设计规划器",
    "title": "GitHub - Vincentwei1021/video-shotcraft: AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 152 shot recipe cards, 209 motion previews, a production-ready template · GitHub",
    "url": "https://github.com/Vincentwei1021/video-shotcraft",
-   "visits": 34,
+   "visits": 38,
    "category": "🤖 AI 创作与生成工具",
    "is_local": false
   },
@@ -580,7 +580,7 @@
    "folder": "其他收藏夹 / 新建文件夹",
    "title": "空白邮票素材 - 搜索 图片",
    "url": "https://cn.bing.com/images/search?view=detailV2&ccid=7hcCi%2FY%2B&id=F2786E71A72001E1224EF71945698E6D99B1A463&thid=OIP.7hcCi_Y-38kx-djXyR6UZQAAAA&mediaurl=https%3A%2F%2Fpngpai.com%2Fpai_img%2Fsml%2F584bc1bf-c5c3-4611-9120-bcf9cbadbb35.png&exph=461&expw=350&q=%E7%A9%BA%E7%99%BD%E9%82%AE%E7%A5%A8%E7%B4%A0%E6%9D%90&FORM=IRPRST&ck=67A19F045224BBD3186960A3834CCF63&selectedIndex=136&itb=1&cw=1375&ch=637&ajaxhist=0&ajaxserp=0",
-   "visits": 613,
+   "visits": 643,
    "category": "📷 图片与素材",
    "is_local": false
   },
@@ -654,7 +654,7 @@
    "folder": "收藏夹栏",
    "title": "个人空间",
    "url": "https://i.chaoxing.com/base?ws=1&t=1788746102572",
-   "visits": 211,
+   "visits": 216,
    "category": "🎓 学习规划与个人项目",
    "is_local": false
   },
@@ -1002,7 +1002,7 @@
    "folder": "收藏夹栏",
    "title": "B站",
    "url": "https://www.bilibili.com/",
-   "visits": 1665,
+   "visits": 1669,
    "category": "📺 社媒与日常",
    "is_local": false
   }
@@ -1090,6 +1090,14 @@
   },
   {
    "folder": "收藏夹栏",
+   "title": "仪表盘 - 北岛AI",
+   "url": "https://beidaotoken.cloud/dashboard",
+   "visits": 12,
+   "category": "📦 软件与工具站",
+   "is_local": false
+  },
+  {
+   "folder": "收藏夹栏",
    "title": "Wechat 图标 - 91 个图标 | Icon-Icons",
    "url": "https://icon-icons.com/zh/icon/social-media-wechat/113790?ii_item_modal=1&ii_modal_origin=%2Fzh%2Ficons%2Fwechat#",
    "visits": 10,
@@ -1117,6 +1125,22 @@
    "title": "封面生成器",
    "url": "https://rahoo.online/",
    "visits": 7,
+   "category": "📦 软件与工具站",
+   "is_local": false
+  },
+  {
+   "folder": "收藏夹栏",
+   "title": "(115) Pinterest",
+   "url": "https://kr.pinterest.com/",
+   "visits": 6,
+   "category": "📦 软件与工具站",
+   "is_local": false
+  },
+  {
+   "folder": "收藏夹栏",
+   "title": "(115) Pinterest",
+   "url": "https://kr.pinterest.com/search/pins/?q=%E8%A7%92%E8%89%B2%E6%8F%92%E7%95%AB&rs=trending&b_id=BJZeCVTWMRY9AAAAAAAAAAA0VS7YUOx_3tOa-3TW1ijs6iEquVWsOLhFyL5Px3rYAUYtlqHytBKePFBqzl9IKfxrjexU7sprfw&source_id=61idcfy1&top_pin_ids=1125968744068498",
+   "visits": 6,
    "category": "📦 软件与工具站",
    "is_local": false
   },
